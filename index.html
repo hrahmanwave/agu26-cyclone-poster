@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Pathways to Cyclone Vulnerability · AGU26 NH21E-2748</title>
+<meta name="description" content="Modelled 10-m wind animations of Cyclones Mora (2017) and Hamoon (2023) at the Anwara–Banshkhali coast, Bangladesh. AGU26 poster NH21E-2748.">
+<style>
+  :root { --navy:#0E2239; --orange:#E8743B; --teal:#1B8A8F; --ink:#1A1F26; --mute:#56606B; --pale:#EEF2F6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Helvetica, Arial, sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
+  header { background:var(--navy); color:#fff; padding:28px 20px 24px; }
+  header .tag { color:var(--orange); font-weight:bold; font-size:14px; letter-spacing:.04em; }
+  header h1 { margin:6px 0 10px; font-size:clamp(22px,4.6vw,34px); line-height:1.2; }
+  header h1 span { color:var(--orange); }
+  header p { margin:2px 0; font-size:14px; color:#C9D6E3; }
+  main { max-width:1000px; margin:0 auto; padding:20px; }
+  h2 { color:var(--navy); font-size:22px; margin:28px 0 8px; border-left:5px solid var(--orange); padding-left:10px; }
+  video, img { width:100%; height:auto; border-radius:8px; background:#000; display:block; }
+  img { background:var(--pale); }
+  .note { background:var(--pale); border-radius:8px; padding:12px 14px; font-size:14px; color:var(--mute); }
+  .grid { display:grid; grid-template-columns:1fr; gap:16px; }
+  @media (min-width:760px) { .grid { grid-template-columns:1fr 1fr; } }
+  figure { margin:0; }
+  figcaption { font-size:13px; color:var(--mute); margin-top:6px; }
+  .btn { display:inline-block; background:var(--orange); color:#fff; text-decoration:none; font-weight:bold; padding:10px 16px; border-radius:6px; margin:6px 8px 0 0; }
+  .btn.alt { background:var(--navy); }
+  footer { max-width:1000px; margin:30px auto 40px; padding:0 20px; font-size:13px; color:var(--mute); }
+</style>
+</head>
+<body>
+<header>
+  <div class="tag">AGU26 · NH21E-2748 · Tue 8 Dec 2026, 08:30–12:00 · Poster Hall ABC</div>
+  <h1>Four Pathways to Cyclone Vulnerability: <span>Household Typologies, Correlation Structure, and Key Informant Perspectives</span> from Southeast Coastal Bangladesh</h1>
+  <p>Md Hasanur Rahman, Zarin Tasnim, Iffat Jahan Shammee, AKM Saiful Islam, Bipin Dulal, Manish Shrestha, Saswata Sanyal</p>
+  <p>Institute of Water and Flood Management (IWFM), BUET · International Centre for Integrated Mountain Development (ICIMOD)</p>
+</header>
+
+<main>
+  <h2>Cyclones Mora (2017) and Hamoon (2023): modelled wind at landfall</h2>
+  <video controls autoplay muted loop playsinline preload="metadata" poster="images/video_poster_frame.jpg">
+    <source src="videos/Mora_Hamoon_wind_combined.mp4" type="video/mp4">
+  </video>
+  <p class="note">Both cyclones crossed the coast just south of Chattogram, over our survey upazilas Anwara and Banshkhali.
+  The animation shows the modelled 10-m wind field hour by hour, the IMD intensity grade along each track,
+  the storm's intensity on the Saffir–Simpson scale, the growing 34/50/64-kt wind swath, and the modelled wind at the two survey upazilas.</p>
+
+  <div class="grid">
+    <figure>
+      <video controls muted playsinline preload="metadata" poster="images/Mora_landfall_still.png"><source src="videos/Mora_wind.mp4" type="video/mp4"></video>
+      <figcaption>Cyclone Mora, 28–31 May 2017 (landfall 30 May, 04:00–05:00 UTC)</figcaption>
+    </figure>
+    <figure>
+      <video controls muted playsinline preload="metadata" poster="images/Hamoon_landfall_still.png"><source src="videos/Hamoon_wind.mp4" type="video/mp4"></video>
+      <figcaption>Cyclone Hamoon, 21–25 Oct 2023 (landfall 24 Oct, 18:00–19:00 UTC)</figcaption>
+    </figure>
+  </div>
+
+  <h2>Landfall and full wind swath</h2>
+  <div class="grid">
+    <figure><img src="images/Mora_landfall_still.png" alt="Modelled wind field of Cyclone Mora at landfall" loading="lazy"><figcaption>Mora at landfall</figcaption></figure>
+    <figure><img src="images/Hamoon_landfall_still.png" alt="Modelled wind field of Cyclone Hamoon at landfall" loading="lazy"><figcaption>Hamoon at landfall</figcaption></figure>
+    <figure><img src="images/Mora_final_swath_still.png" alt="Full modelled wind swath of Cyclone Mora" loading="lazy"><figcaption>Mora: complete modelled swath</figcaption></figure>
+    <figure><img src="images/Hamoon_final_swath_still.png" alt="Full modelled wind swath of Cyclone Hamoon" loading="lazy"><figcaption>Hamoon: complete modelled swath</figcaption></figure>
+  </div>
+
+  <h2>Poster</h2>
+  <a class="btn" href="poster/AGU26_NH21E-2748_Rahman_poster.pdf">Download poster (PDF)</a>
+  <a class="btn alt" href="https://sites.google.com/view/rahmanhasanur/home">Md Hasanur Rahman · website</a>
+
+  <h2>How the wind fields were made</h2>
+  <p class="note">
+  <b>Modelled, not observed.</b> Track, maximum sustained wind and pressure drop come from the IMD RSMC New Delhi best track.
+  The 10-m wind field is a Holland (1980) parametric vortex with radius of maximum wind from Willoughby et al. (2006),
+  a 20° inflow angle and a storm-motion asymmetry. Saffir–Simpson categories are estimated from the IMD 3-min wind
+  with 1-min ≈ 1.05 × 3-min (WMO guidance). Code: <a href="https://github.com/hrahmanwave/agu26-cyclone-poster/tree/main/code">github.com/hrahmanwave/agu26-cyclone-poster</a>.
+  </p>
+</main>
+
+<footer>
+  References: Holland, G. J. (1980), Monthly Weather Review 108, 1212–1218 · Willoughby, H. E., Darling, R. W. R., &amp; Rahn, M. E. (2006), Monthly Weather Review 134, 1102–1120 ·
+  India Meteorological Department, RSMC New Delhi cyclone reports and best tracks. Map data: OpenStreetMap (ODbL), geoBoundaries (CC BY 4.0), Natural Earth.
+</footer>
+</body>
+</html>
