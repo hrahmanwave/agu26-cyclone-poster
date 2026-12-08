@@ -2,6 +2,8 @@
 
 Supplementary material for the AGU26 poster **"Four Pathways to Cyclone Vulnerability: Household Typologies, Correlation Structure, and Key Informant Perspectives from Southeast Coastal Bangladesh"** (Md Hasanur Rahman, Zarin Tasnim, Iffat Jahan Shammee, AKM Saiful Islam, Bipin Dulal, Manish Shrestha, Saswata Sanyal).
 
+**Contact:** Md Hasanur Rahman · rahman.hasanurce@gmail.com · [LinkedIn](https://www.linkedin.com/in/rahmanmdhasanur/)
+
 **Web page (scan the QR code on the poster):** https://hrahmanwave.github.io/agu26-cyclone-poster/
 
 ## Contents
